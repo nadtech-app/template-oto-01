@@ -1,0 +1,9 @@
+{
+ "path": "/veloz-cross-1890p.html",
+ "title": "Veloz Cross",
+ "description": "",
+ "ogImage": "/sites/toyotasaigon/drive/image/veloz-cross-7485j58.webp",
+ "bodyClass": "",
+ "pageKey": "productlist",
+ "html": "<section class=\"breadcrumb-hero\"> <div class=\"container\"> <h1 class=\"page-title\">Veloz Cross</h1> <nav class=\"breadcrumbs\"> <ol class=\"breadcrumb\" itemscope itemtype=\"https://schema.org/BreadcrumbList\"> <li class=\"breadcrumb-item\" itemprop=\"itemListElement\" itemscope itemtype=\"https://schema.org/ListItem\"> <a title=\"Trang chủ\" itemprop=\"item\" itemtype=\"https://schema.org/Thing\" href=\"/\"><span itemprop=\"name\"><span data-lang='bc_home'>Trang chủ</span></span></a> <meta itemprop=\"position\" content=\"1\"> </li><li class=\"breadcrumb-item\" itemprop=\"itemListElement\" itemscope itemtype=\"https://schema.org/ListItem\"> <a title=\"Bảng giá xe\" itemprop=\"item\" itemtype=\"https://schema.org/Thing\" href=\"/san-pham.html\"><span itemprop=\"name\">Bảng giá xe</span></a> <meta itemprop=\"position\" content=\"2\"> </li><li class=\"breadcrumb-item\" itemprop=\"itemListElement\" itemscope itemtype=\"https://schema.org/ListItem\"> <a title=\"Veloz Cross\" itemprop=\"item\" itemtype=\"https://schema.org/Thing\" href=\"/veloz-cross-1890p.html\"><span itemprop=\"name\">Veloz Cross</span></a> <meta itemprop=\"position\" content=\"3\"> </li> </ol> </nav> </div> </section> <section class=\"wrap\"> <div class=\"container\"> <div class=\"box box-product-list\"> <div class=\"box-body\"> <p class=\"empty-data\">Dữ liệu đang được cập nhật, vui lòng quay lại sau!</p> </div> </div> </div> </section> <section class=\"wrap\"> <div class=\"container\"> </div> </section>"
+}
