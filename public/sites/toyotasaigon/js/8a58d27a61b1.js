@@ -1,0 +1,4 @@
+
+        var variants=[];
+        var productVariants=[];
+    

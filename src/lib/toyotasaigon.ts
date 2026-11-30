@@ -1,5 +1,4 @@
 import index from "@/content/toyotasaigon/index.json";
-import site from "@/content/toyotasaigon/site.json";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -9,11 +8,12 @@ export type Page = {
   description: string;
   ogImage: string;
   bodyClass: string;
-  pageKey: string;
+  styles: string;
+  scripts: string[];
   html: string;
 };
 
-export { index, site };
+export { index };
 
 export function getPage(slug: string[] = []): Page | undefined {
   const p = "/" + slug.map(decodeURIComponent).join("/");

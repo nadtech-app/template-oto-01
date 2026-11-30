@@ -1,7 +1,3 @@
-/* Source theme (Bootstrap-based, public/sites/toyotasaigon/theme.css) owns base styles, so Tailwind
-   loads without preflight. Components mirroring Bootstrap markup are not scanned, otherwise Tailwind
-   emits same-named utilities (.collapse, .fixed, .container...) that clash with the theme. */
+/* The source theme's own CSS is inlined per page; Tailwind loads without preflight so it doesn't fight it. */
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities) source(none);
-@source "../components";
-@source not "../components/sites/toyotasaigon";

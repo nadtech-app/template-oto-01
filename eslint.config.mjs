@@ -13,6 +13,7 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
     "docs/research/**", // downloaded source files
+    "public/sites/**", // downloaded source theme scripts
   ]),
 ]);
 
